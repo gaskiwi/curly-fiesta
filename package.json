@@ -1,0 +1,26 @@
+{
+  "name": "curly-fiesta",
+  "version": "1.0.0",
+  "description": "Access Keys for Agentic AIs with GraphQL and AWS CloudFormation support",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test src/tests/*.test.js"
+  },
+  "keywords": [
+    "graphql",
+    "access-keys",
+    "aws",
+    "cloudformation",
+    "agentic-ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "graphql": "^16.8.1",
+    "graphql-yoga": "^5.1.1",
+    "uuid": "^9.0.1"
+  }
+}
